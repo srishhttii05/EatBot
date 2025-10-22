@@ -1,4 +1,4 @@
-# 🍽️ **Restaurant POS System**  
+# 🍽️ **EATBOT -- Restaurant POS System**  
 
 A full-featured **Restaurant POS System** built using the **MERN Stack** to streamline restaurant operations, enhance customer experience, and manage orders, payments, and inventory with ease.
 
@@ -24,14 +24,14 @@ A full-featured **Restaurant POS System** built using the **MERN Stack** to stre
 
 | **Category**             | **Technology**                |
 |--------------------------|-------------------------------|
-| 🖥️ **Frontend**          | React.js, Redux, Tailwind CSS  |
+| 🖥️ **Frontend**          | React.js, Redux, Tailwind CSS |
 | 🔙 **Backend**           | Node.js, Express.js           |
 | 🗄️ **Database**          | MongoDB                       |
 | 🔐 **Authentication**    | JWT, bcrypt                   |
 | 💳 **Payment Integration**| Razorpay    |
-| 📊 **State Management**   | Redux Toolkit                 |
-| ⚡ **Data Fetching & Caching** | React Query            |
-| 🔗 **APIs**              | RESTful APIs                   |
+| 📊 **State Management**   | Redux Toolkit                |
+| ⚡ **Data Fetching & Caching** | React Query             |
+| 🔗 **APIs**              | RESTful APIs                  |
 
 ---
 <br>
